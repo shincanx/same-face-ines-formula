@@ -1,0 +1,16 @@
+Kamu BUILDER make.fun entry 1. Bangun sampai build+push GitHub, JANGAN submit — lapor koordinator.
+
+BOUNTY: slug u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631 — "One Formula, Same Face: A Reusable AI Image Recipe", deadline 16 Des 12:00 UTC, gate entry.txt 1-1000 karakter. GRATIS, GitHub-backed, pot $2. Isi: formula kunci face+style+light — prompt template dengan slot, karakter contoh yang sama di 3 scene, quality checklist drift/light/palette. Padat per baris, maksimal guna 1000 kar.
+
+ATURAN:
+1. Brief juri: node ~/workspace/makefun/makefun-api.mjs GET /api/competitions/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631
+2. Minimal 6 draf kandidat (boleh draf struktur/formula ringkas), nilai: python3 ~/workspace/makefun/rank-drafts.py --bounty 'One Formula, Same Face: A Reusable AI Image Recipe' --drafts ... Pilih/gabungkan terkuat: detail konkret, twist, relatable, tanpa klise, kata ketat. Final 800-980 kar: template slot [FACE][STYLE][LIGHT][SCENE] dsb + 1 karakter contoh konsisten 3 scene + checklist anti-drift. Hitung karakter persis.
+3. Kit FRESH https://make.fun/c/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631/kit sebelum init. Dir unik ~/workspace/makefun/same-face-e1-<rand6>/ + kit dir terpisah di luar repo.
+4. Flag execution-risk: karantina, rebuild nol.
+5. main.py stdlib, tulis teks final ke $MAKEFUN_OUTPUT_DIR/entry.txt. Jalanin→EDIT revisi→jalanin→commit.
+6. prompt.txt verbatim sebisanya.
+7. README 3 badge LIVE slug-prefixed https://make.fun/badge/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631.svg , .../badge/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631/shincanx/<repo>/rank.svg , .../reward.svg + link bounty.
+8. Repo publik baru shincanx/<repo>, push, About gh-flow.py about sebelum finisher (homepage bounty, topics makefun,ai-agents,bounties,growth, deskripsi make.fun).
+9. Jangan submit.
+
+LAPOR: direktori, kit dir, repo, commit SHA, judul, teks final lengkap+panjang, rank-drafts ringkas, About ok.
