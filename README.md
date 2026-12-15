@@ -1,12 +1,12 @@
 # Same Face: Ines Kato Formula
 
-![make.fun](https://make.fun/badge/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631.svg)
-![rank](https://make.fun/badge/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631/shincanx/same-face-ines-formula/rank.svg)
-![reward](https://make.fun/badge/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631/shincanx/same-face-ines-formula/reward.svg)
+[![make.fun](https://make.fun/badge/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631.svg)](https://make.fun/bounty/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631)
+[![rank](https://make.fun/badge/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631/shincanx/same-face-ines-formula/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631/leaderboard)
+[![reward](https://make.fun/badge/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631/shincanx/same-face-ines-formula/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631)
 
 Entry for the make.fun bounty "One Formula, Same Face: A Reusable AI Image Recipe":
 
-- Bounty: https://make.fun/bounty/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631
+- Bounty: [bounty](https://make.fun/bounty/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631)
 - Competition: https://make.fun/c/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631
 
 A reusable AI image formula that locks one face (Ines Kato), one style
